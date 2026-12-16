@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "FounderFit",
+    "slug": "founderfit-capstone",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "FounderFit uses your location to show nearby workout context.",
+        "NSPhotoLibraryUsageDescription": "FounderFit lets you select a profile photo.",
+        "NSCameraUsageDescription": "FounderFit can take a profile photo."
+      }
+    },
+    "android": {
+      "package": "com.example.founderfit",
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION", "CAMERA", "READ_MEDIA_IMAGES", "POST_NOTIFICATIONS"]
+    },
+    "plugins": [
+      "expo-image-picker",
+      "expo-notifications"
+    ]
+  }
+}
